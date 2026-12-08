@@ -8,6 +8,8 @@
   <a href="https://play.astrorace.app/"><img src="https://img.shields.io/badge/PLAY_LIVE_IN_BROWSER-play.astrorace.app-00d4ff?style=for-the-badge&labelColor=09192c" alt="Play Live"></a>
   <a href="https://astrorace.gitbook.io/astrorace-docs/"><img src="https://img.shields.io/badge/WHITEPAPER_%26_DOCS-GITBOOK-f5bd69?style=for-the-badge&labelColor=09192c" alt="Documentation"></a>
   <a href="https://x.com/astroracegame"><img src="https://img.shields.io/badge/X_(TWITTER)-%40astroracegame-ffffff?style=for-the-badge&labelColor=09192c" alt="X @astroracegame"></a>
+  <a href="https://discord.gg/D3JKc2rEmh"><img src="https://img.shields.io/badge/DISCORD-COMMUNITY-7289da?style=for-the-badge&labelColor=09192c" alt="Discord"></a>
+  <a href="https://t.me/astrorace_chat"><img src="https://img.shields.io/badge/TELEGRAM-CHAT-26a5e4?style=for-the-badge&labelColor=09192c" alt="Telegram"></a>
 </p>
 
 ---
